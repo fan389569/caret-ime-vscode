@@ -1,0 +1,9 @@
+sandbox*/**
+*.log
+*.vsix
+*.ps1
+*.cs
+integration.js
+colorTest.js
+package-lock.json
+.gitignore
