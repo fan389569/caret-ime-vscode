@@ -4,6 +4,7 @@ sandbox*/**
 *.ps1
 *.cs
 integration.js
-colorTest.js
+cursorTest.js
 package-lock.json
 .gitignore
+pinyinTest.js

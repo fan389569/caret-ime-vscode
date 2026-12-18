@@ -2,7 +2,7 @@
   "name": "caret-ime",
   "publisher": "fan389569",
   "displayName": "Caret IME",
-  "version": "0.2.0",
+  "version": "0.2.2",
   "description": "注释、空字符串和中文字符串用中文，代码用英文。选区和多光标时暂停。",
   "engines": {
     "vscode": "^1.90.0"
@@ -24,7 +24,6 @@
     ]
   },
   "dependencies": {
-    "jsonc-parser": "^3.3.1",
     "vscode-oniguruma": "^2.0.1",
     "vscode-textmate": "^9.4.1"
   },

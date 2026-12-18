@@ -50,7 +50,7 @@ function createParser(extensions){
   while(b+1<tokens.length&&kind(tokens[b+1])===r&&!boundary(b,'end')&&!boundary(b+1,'begin'))b++
   const start=tokens[a].startIndex, raw=line.slice(start,tokens[b].endIndex)
   const body=raw.replace(/^[rubf]*(?:"""|'''|["'`])/i,'').replace(/(?:"""|'''|["'`])$/,'')
-  return {key:'string:'+n+':'+start,zh:!body||han.test(body)}
+  return {key:'string:'+n+':'+start,stringStart:start,zh:!body||han.test(body)}
  }
  return {context,invalidate(doc,line){const rows=cache.get(doc);if(rows)rows.length=Math.min(rows.length,line)}}
 }

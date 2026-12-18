@@ -1,4 +1,4 @@
-param([Parameter(Mandatory)][ValidateSet('colorTest','integration')][string]$Suite)
+param([Parameter(Mandatory)][ValidateSet('cursorTest','integration')][string]$Suite)
 $ErrorActionPreference = 'Stop'
 Set-Location $PSScriptRoot
 $profileDir = Join-Path $PSScriptRoot 'sandbox-tests'
